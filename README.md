@@ -2,9 +2,9 @@
 
 # 0xethanq
 
-**Building Crypto AI Trading Systems & Open Agent Tooling**
+**Self-hosted crypto quant infrastructure & commit-pinned AI agent trading tooling**
 
-[TradeSkill (`tradeskill.si`)](https://tradeskill.si/) · [AstraQuant (`astraquant.top`)](https://astraquant.top/)
+[AstraQuant (`astraquant.top`)](https://astraquant.top/) · [TradeSkill (`tradeskill.si`)](https://tradeskill.si/)
 
 </div>
 
@@ -12,37 +12,50 @@
 
 ## Ecosystem Architecture
 
-A two-layer open ecosystem built for AI-assisted and autonomous crypto trading — **deterministic risk boundaries, local-first credentials, and reproducible builds**.
+A two-layer open ecosystem built for interactive and unattended crypto trading — **deterministic risk boundaries, local-first credentials, and reproducible builds**.
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────┐
 │  Layer 1 · Interactive AI Agent Skills (IDE / CLI)                      │
 │  TradeSkill · https://tradeskill.si                                     │
-│  95 bundled MIT/Apache-2.0 skills · 156 official catalog entries        │
-│  15 CEXs & DEXs · Claude Code / Cursor / Codex / Windsurf / OpenCode    │
+│  110 bundled skills · 164 catalog entries · 16 CEXs & DEXs              │
+│  Keyless funding scanner · Claude Code / Cursor / Codex / Windsurf      │
 └───────────────────────────────────┬─────────────────────────────────────┘
                                     │ Research, CLI ops & skill workflows
                                     ▼
 ┌─────────────────────────────────────────────────────────────────────────┐
-│  Layer 2 · 24/7 Autonomous Quant Execution Engine (Self-Hosted)         │
+│  Layer 2 · 24/7 Self-Hosted Quant Terminals (v1.0.2 GA)                 │
 │  AstraQuant · https://astraquant.top                                    │
-│  Multi-LLM Investment Council + Deterministic Python Risk Gates         │
-│  OKX Native V5 Execution · Cloud OCO Stop-Loss · Closed-Loop Evolution  │
+│  V3 Multi-Playbook + 62 Fail-Closed Risk Guardrails + Backtest Workbench│
+│  Single-venue isolation: OKX V5 · Gate.io V4 · Binance USDⓈ-M           │
 └─────────────────────────────────────────────────────────────────────────┘
 ```
 
 ## Core Projects
 
-| Project | Layer | Stack & Focus | Website | Repository |
-|---|---|---|---|---|
-| **AstraQuant** | 24/7 Autonomous Quant Engine | Python · FastAPI · Vue 3 · Multi-LLM Council · Physical Risk Gates · OKX V5 | [astraquant.top](https://astraquant.top/) | [`0xethanq/astra-quant-agent`](https://github.com/0xethanq/astra-quant-agent) |
-| **TradeSkill** | Crypto AI Agent Skills Hub | 95 Bundled Skills · 156 Catalog Entries · 15 Exchanges & DEXs · SHA-256 Verified | [tradeskill.si](https://tradeskill.si/) | [`0xethanq/crypto-trading-skills`](https://github.com/0xethanq/crypto-trading-skills) |
+| Project | Role | Live | Repository |
+|---|---|---|---|
+| **AstraQuant · OKX V5** | Self-hosted OKX perpetuals AI quant terminal (`v1.0.2 GA`) | [okx.astraquant.top](https://okx.astraquant.top/) | [`0xethanq/astra-quant-agent`](https://github.com/0xethanq/astra-quant-agent) |
+| **AstraQuant · Gate V4** | Self-hosted Gate.io V4 USDT-M quant terminal | [gate.astraquant.top](https://gate.astraquant.top/) | [`0xethanq/astra-quant-gate`](https://github.com/0xethanq/astra-quant-gate) |
+| **AstraQuant · Binance** | Self-hosted Binance USDⓈ-M quant terminal | [bn.astraquant.top](https://bn.astraquant.top/) | [`0xethanq/astra-quant-binance`](https://github.com/0xethanq/astra-quant-binance) |
+| **TradeSkill** | 110 bundled / 164 catalog AI agent skills across 16 venues | [tradeskill.si](https://tradeskill.si/) | [`0xethanq/crypto-trading-skills`](https://github.com/0xethanq/crypto-trading-skills) |
+
+## Quick Start
+
+```sh
+# Install official exchange & DEX skills for Claude Code, Cursor, Codex, or Windsurf
+npx skills add 0xethanq/crypto-trading-skills
+
+# Scan live cross-exchange perpetual funding rates & basis without API keys
+python3 skills/tradeskill/scripts/funding_scanner.py --symbols BTC,ETH,SOL,HYPE
+```
 
 ## Engineering Principles
 
-- **Hypothesis vs. Enforcement**: Models analyze structure and propose intent; deterministic code enforces position sizing, R:R floors, leverage clamps, and exchange-side cloud stops.
-- **Local-First Security**: API keys, secrets, and signing stay strictly on your own host or official local exchange CLIs — never hosted on third-party servers.
-- **Reproducible & Auditable**: Upstream commit locks, automated CI contract gates, fail-closed paper-trading defaults, and transparent attribution.
+- **Hypothesis vs. Enforcement**: Models analyze structure and veto risk; deterministic Python enforces 62 risk guardrails, position sizing, R:R floors, leverage caps, and exchange-side cloud stops.
+- **Single-Venue Isolation**: Separate editions for OKX V5, Gate V4, and Binance USDⓈ-M eliminate cross-exchange margin-mode and order-lifecycle ambiguity.
+- **Local-First Security**: API keys, passphrases, and private keys stay strictly on your own host or local official CLIs — never hosted on third-party servers.
+- **Reproducible & Auditable**: Commit-pinned skills, SHA-256 package digests, manifest-verified releases, and fail-closed paper-trading defaults.
 
 ---
 
