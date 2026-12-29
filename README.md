@@ -1,4 +1,8 @@
-# 0xethanq
+<p align="center">
+  <img src="assets/fay.png" width="144" height="144" alt="小菲鹅 FAY · 灵感来电" />
+</p>
+
+<h1 align="center">小菲鹅 FAY · @0xethanq</h1>
 
 I build tools for people who want to see how a trading decision becomes an order.
 
